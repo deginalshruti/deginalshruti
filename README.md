@@ -104,4 +104,4 @@ C++ implementations and problem-solving practice covering fundamental data struc
 <p align="center">
   <i>Learning consistently. Building with purpose. Growing through problem solving.</i>
 </p>
-<p>I love to think, solve, find new solutions &hearts;</p>
+<p>I love to think, solve, find new solutions &hearts; ,solving problems</p>
